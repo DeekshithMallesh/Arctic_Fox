@@ -1,0 +1,12 @@
+# .NET build outputs and locally published binaries
+[Bb]in/
+[Oo]bj/
+publish/
+
+# Machine-specific IDE settings
+.vs/
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
