@@ -1,8 +1,20 @@
-# Arctic Fox V1
-
-[Download the Windows x64 installer](https://github.com/DeekshithMallesh/ArcticFoxHub-Releases/releases/latest) from the public releases repository. The installer includes .NET and adds a Start menu entry with Ctrl + Alt + F. Desktop and sign-in shortcuts are optional.
+# Arctic Fox Hub
 
 Arctic Fox Hub is a Windows desktop companion for the Arctic Fox Pureview transparent mouse. It shows the connection status, lets you choose a pointer speed preset, and remaps the mouse’s Boss key.
+
+## Install on Windows
+
+[Download the Windows x64 installer (v1.0.1)](https://github.com/DeekshithMallesh/Arctic_Fox/releases/download/v1.0.1/ArcticFoxHub-Setup-v1.0.1.exe) or select **ArcticFoxHub-Setup-v1.0.1.exe** above and click **Download raw file**.
+
+1. Run the installer on Windows 10 build 19041 or newer, including Windows 11. The .NET runtime is included. Desktop and sign-in shortcuts are optional.
+2. If your mouse is not already connected, plug in its USB receiver or pair **Arcticfox-BTM** in Windows Bluetooth settings.
+3. Search for **Arctic Fox Hub** in Start or press **Ctrl + Alt + F**. No account or further setup is needed.
+
+The installer is unsigned, so Windows may display an unknown publisher warning. The SHA-256 checksum is
+
+    5441c6a7d7fab0590a41c2971df0d97aee31d1560998a6b074fd4092bbfd3043
+
+Choose **Exit** from the tray menu before upgrading or uninstalling. You can uninstall the app from Windows Settings under Apps.
 
 ![Arctic Fox Hub with the Boss key and DPI controls marked on the mouse](docs/overview.png)
 
