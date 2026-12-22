@@ -9,8 +9,9 @@
     <UseWindowsForms>true</UseWindowsForms>
     <ApplicationIcon>Assets\ArcticFoxHub.ico</ApplicationIcon>
     <AssemblyName>ArcticFoxHub</AssemblyName>
-    <Product>Arctic Fox Hub</Product>
-    <Version>1.0.1</Version>
+    <Product>Arctic Fox</Product>
+    <AssemblyTitle>Arctic Fox</AssemblyTitle>
+    <Version>1.0.2</Version>
   </PropertyGroup>
 
   <ItemGroup>

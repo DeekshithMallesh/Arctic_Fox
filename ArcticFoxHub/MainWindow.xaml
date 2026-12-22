@@ -1,7 +1,7 @@
 <Window x:Class="ArcticFoxHub.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Arctic Fox Hub — Transparent Mouse Control"
+        Title="Arctic Fox — Transparent Mouse Control"
         Icon="pack://application:,,,/Assets/ArcticFoxHub.ico"
         WindowStyle="None" ResizeMode="CanResize"
         Height="650" Width="980"
@@ -394,7 +394,7 @@
                 </StackPanel>
                 <Path Width="27" Height="27" Stretch="Uniform" HorizontalAlignment="Left" VerticalAlignment="Center"
                       Data="{StaticResource FoxMark}" Fill="{DynamicResource AccentBrush}"
-                      AutomationProperties.Name="Arctic Fox Hub"/>
+                      AutomationProperties.Name="Arctic Fox"/>
             </DockPanel>
         </Border>
     <Grid x:Name="LayoutRoot" ClipToBounds="True" TextElement.FontSize="14" Background="{DynamicResource Workspace}">

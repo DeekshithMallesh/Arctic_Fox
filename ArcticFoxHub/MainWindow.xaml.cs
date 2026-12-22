@@ -158,7 +158,7 @@ public partial class MainWindow : Window
             {
                 Debug.WriteLine(ex);
                 MessageBox.Show(this, "This selection is active for this session, but could not be saved.",
-                    "Arctic Fox Hub", MessageBoxButton.OK, MessageBoxImage.Warning);
+                    "Arctic Fox", MessageBoxButton.OK, MessageBoxImage.Warning);
             }
         };
     }
@@ -291,7 +291,7 @@ public partial class MainWindow : Window
         }
 
         var menu = new Forms.ContextMenuStrip();
-        menu.Items.Add("Open Arctic Fox Hub", null, (_, _) => RestoreFromTray());
+        menu.Items.Add("Open Arctic Fox", null, (_, _) => RestoreFromTray());
         menu.Items.Add(new Forms.ToolStripSeparator());
         menu.Items.Add("Exit", null, (_, _) =>
         {
@@ -302,7 +302,7 @@ public partial class MainWindow : Window
         _trayIcon = new Forms.NotifyIcon
         {
             Icon = _trayMenuIcon ?? Drawing.SystemIcons.Application,
-            Text = "Arctic Fox Hub",
+            Text = "Arctic Fox",
             ContextMenuStrip = menu,
             Visible = true
         };
