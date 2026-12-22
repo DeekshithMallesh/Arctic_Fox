@@ -6,6 +6,8 @@ namespace ArcticFoxHub;
 public partial class App : Application
 {
     private EventWaitHandle? _showWindow;
+    // Inno Setup checks for this handle before upgrading or uninstalling.
+    private Mutex? _setupGuard;
     private RegisteredWaitHandle? _listener;
 
     protected override void OnStartup(StartupEventArgs e)
@@ -21,6 +23,7 @@ public partial class App : Application
             return;
         }
 
+        _setupGuard = new Mutex(false, @"Local\ArcticFoxHub.Running");
         var window = new MainWindow();
         MainWindow = window;
         _listener = ThreadPool.RegisterWaitForSingleObject(_showWindow,
@@ -33,6 +36,7 @@ public partial class App : Application
     {
         _listener?.Unregister(null);
         _showWindow?.Dispose();
+        _setupGuard?.Dispose();
         base.OnExit(e);
     }
 }

@@ -1,10 +1,12 @@
 # Arctic Fox V1
 
+[Download the Windows x64 installer](https://github.com/DeekshithMallesh/ArcticFoxHub-Releases/releases/latest) from the public releases repository. The installer includes .NET and adds a Start menu entry with Ctrl + Alt + F. Desktop and sign-in shortcuts are optional.
+
 Arctic Fox Hub is a Windows desktop companion for the Arctic Fox Pureview transparent mouse. It shows the connection status, lets you choose a pointer speed preset, and remaps the mouse’s Boss key.
 
 ![Arctic Fox Hub with the Boss key and DPI controls marked on the mouse](docs/overview.png)
 
-## Run the app
+## Run the app from source
 
 Use Windows 10 version 2004 (build 19041) or later on x64, with the .NET 8 SDK installed. From PowerShell in the repository root, run
 
@@ -37,6 +39,10 @@ dotnet publish ArcticFoxHub/ArcticFoxHub.csproj -c Release -r win-x64 --self-con
 ```
 
 The executable is written to `ArcticFoxHub/publish/win-x64/ArcticFoxHub.exe`. Generated binaries and build folders are excluded from Git.
+
+## Build the installer
+
+Install Inno Setup 6 and the .NET 8 SDK on Windows. Run `./installer/build.ps1` from PowerShell. It publishes the self-contained application and builds a per-user installer under `installer/publish/`. The filename uses the project version. Keep the Inno Setup AppId unchanged across upgrades. Exit the running hub from the tray before updating or uninstalling.
 
 ## Repository layout
 
